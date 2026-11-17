@@ -8,8 +8,18 @@ const modalityArr = ['yells loudly', 'whispers seductively',
 	'gently whispers in your ear', 'purrs like a kitten', 
 	'shouts rudely'];
 
-const statementArr = ['Today will];
+const statementArr = ['that today will not be very successful for you.', 
+	'that your hair is very nice.', 'that you are very naughty!',
+	'that they have a small sausage.', 'that you forgot your boss\'s birthday.', 
+	'that nobody likes hamsters.'];
+	
+function elementPicker (inputArray) {
+	return inputArray[Math.floor(Math.random() * inputArray.length)]
+};
 
+let speaker = elementPicker(speakerArr);
+let modality = elementPicker(modalityArr);
+let statement = elementPicker(statementArr);
 
 // Final Output:
-console.log(speaker + ' ' + modality + ': ' + statement);
+console.log(speaker + ' ' + modality + ' ' + statement);
