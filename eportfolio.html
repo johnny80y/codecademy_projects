@@ -1,31 +1,50 @@
 <!DOCTYPE html>
 <main>
+<div class="grid-container">
 <head>
-  <title>Page Title</title>
-  <nav>
-	  <ul>
-		  <li>
-		  Main Page
-		  </li>
-		  <li>
-		  Contact
-		  </li>
-	  </ul>
-  </nav>
+  <title>Sample Project of an Interactive Website</title>
+  <link rel="stylesheet" href="ressources/stylesheet.css">
+  <script src="ressources/script.js" defer></script>
 </head>
 <body>
-  <h1>This is my ePortfolio Project</h1>
-  <h2>First Article: I like Turtles</h2>
-  <p>Turtles are pretty great, aren't they?</p>
-  <img src="/ressources/turtle.jpg" alt="A turtle in the ocean" width="500">
-  <br>
-  <h2>I like Chicken Nuggets</h2>
-  <p>Nuggies are also great. So crispy.</p>
-  <img src="/ressources/nuggies.jpg" alt="Gross chicken nuggets" width="500">
+  <h1 class='header'>This is my ePortfolio Project</h1>
+  <div class="left" id='turtle'>
+	<h2>First Article: I like Turtles</h2>
+	<p>Turtles are pretty great, aren't they?</p>
+	<img src="ressources/turtle.jpg" alt="A turtle in the ocean" width="200">
+  </div>
+  <div class="middle" id='nuggies'>
+	  <h2>I like Chicken Nuggets</h2>
+	  <p>Nuggies are also great. So crispy.</p>
+	  <img src="ressources/nuggies.jpg" alt="Tasty chicken nuggets" width="200">
+	</div>
+	<div class="middle" id='secret' hidden>
+		<h2>I like Secrets</h2>
+		<p>You saw nothing...</p>
+		<img src="ressources/secret.jpg" alt="Woman sushing" width="200">
+	</div>
+	<div class="right" id='rockets'>
+		<h2>I like Rockets</h2>
+		<p>Nuggies are also great. So crispy.</p>
+		<img src="ressources/rocket.jpg" alt="A space shuttle" width="200">
+	</div>
 
 
 </body>
 <footer>
 Copyright by me.
+<nav>
+	  <ul>
+		  <li>
+		  <a href="eportfolio.html">Main Page</a>
+		  </li>
+		  <li>
+		  <a href="contacts.html">Contacts</a>
+		  </li>
+	  </ul>
+  </nav>
 </footer>
+</div>
 </main>
+
+<button id='secret-button' type="button">secret</button>
